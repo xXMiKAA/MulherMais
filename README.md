@@ -118,8 +118,6 @@ de novo: ele troca a API e o site e mantém o `.env` do pacote. Detalhes em `ser
 | `ANTHROPIC_API_KEY` | Opcional. Com a chave, a IA redige o e-mail; sem ela, usa um texto padrão. |
 
 A conferência automática do registro profissional precisa de acesso a um serviço de consulta
-(veja [docs/fase-2.md](docs/fase-2.md#conferência-do-registro-profissional)). Sem isso, cada
-cadastro fica pendente e a equipe confere no site oficial do conselho pelo painel.
 
 ## Design (Figma)
 
@@ -134,3 +132,7 @@ Logo:
 Cores:
 
 <img width="1600" height="1200" alt="Paleta de cores do Mulher+" src="https://github.com/user-attachments/assets/9f1eb545-8d9a-44e3-8b87-057723968956" />
+(veja [docs/fase-2.md](docs/fase-2.md#conferência-do-registro-profissional)). Sem isso, cada
+cadastro fica pendente e a equipe confere no site oficial do conselho pelo painel.
+
+
