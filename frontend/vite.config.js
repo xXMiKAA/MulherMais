@@ -10,6 +10,8 @@ const apiProxy = {
 }
 
 export default defineConfig({
+  // No GitHub Pages o site fica em /MulherMais/; o workflow define VITE_BASE.
+  base: process.env.VITE_BASE || '/',
   plugins: [react()],
   server: {
     proxy: apiProxy,
